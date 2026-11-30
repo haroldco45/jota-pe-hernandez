@@ -1,7 +1,13 @@
 {
-  "actualizado": "2026-11-29T18:25:11.128Z",
+  "actualizado": "2026-11-30T00:34:25.680Z",
   "canal": "UCn5ZEYfPJF_D84XFS0u434w",
   "noticias": [
+    {
+      "titulo": "Nace el Partido Republicano en Colombia y redefine su tablero político en el Tolima",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJ4V2RZVEQwOHF6S0RwWnp5RWxXZ2xLTS05VzJ6X21aTVk3OFhSNnZGUXNqcWFmWW4wUWplWGxjWGFzTjI2SmZWeVh6Y01ZSngtczVSZ3BBc2xTbTlDWk5qc050WVc3alBUZ3JSSG9VaGFaejhMelYwWFo5bDJKRzlkREUxQ3prNG5fYXVtbjdjNDN6WnJIcnlab1p2ZXVvRkNDbWFoRnhRbGk30gGyAUFVX3lxTE5HcDFuQk43TG4zOXJhbXlfZ0JDYWQwWUhVZFM0aG9wVmFnWEdTZ0YxV21zWnRmOVRZVGNDQThyNzg3UVRfMXQ5dUpRa2g2MUJhVXFmUkFvdmViUU00NDdkdFNBYVpBYTlMNUdaUTZvc1VTM240YmVYd3pPQVlZNTVkeFZxNWoySTEwU1VUVEpnN0NEZ2JiMFpXZ0lPMEdSX1dvaXM3X1Q4X0N2d0lkS3hiYUE?oc=5",
+      "fuente": "Enfoque TeVe",
+      "fecha": "2026-11-28T21:12:42.000Z"
+    },
     {
       "titulo": "Jota Pe Hernández asegura que Gustavo Petro tendría miedo ante una posible extradición a Estados Unidos",
       "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ZUxraW5XZ2d2TnF4NktEWTFhTDVZTGxmcF9nR041R3YydU9xWEJiUHQ3eVFVeHRmOW1SNDN4Nm53aDFlNHhKUUhTRXhBaWlQVmlfb2J2OUFsZldHWks5b1lfNVpqV0l6dDQ0TXlKR3lrSjQ?oc=5",
@@ -49,12 +55,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUFWUkszX1ZrVDRJZGkxenRBUm9QallWdjBITDRSWXlSdDlLd3Q4SkxKVmMtNTBHdmozVTh3NVlFZnI1eEFMNl8xeWs5MW1tWENuSWxkcHZvYmNpUGxfZ3NicFlybUpYcGx5c21RNUlUMUxadTNCNG5fcWJnblp5bVBVUmI2RXFMVms0cFl3TzJ3akhqeXlXcGRvbDg4c0E?oc=5",
       "fuente": "Noticias De Buenaventura, Colombia Y El Mundo",
       "fecha": "2026-11-27T11:16:07.000Z"
-    },
-    {
-      "titulo": "Nace el Partido Republicano en Colombia y redefine su tablero político en el Tolima",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJ4V2RZVEQwOHF6S0RwWnp5RWxXZ2xLTS05VzJ6X21aTVk3OFhSNnZGUXNqcWFmWW4wUWplWGxjWGFzTjI2SmZWeVh6Y01ZSngtczVSZ3BBc2xTbTlDWk5qc050WVc3alBUZ3JSSG9VaGFaejhMelYwWFo5bDJKRzlkREUxQ3prNG5fYXVtbjdjNDN6WnJIcnlab1p2ZXVvRkNDbWFoRnhRbGk30gGyAUFVX3lxTE5HcDFuQk43TG4zOXJhbXlfZ0JDYWQwWUhVZFM0aG9wVmFnWEdTZ0YxV21zWnRmOVRZVGNDQThyNzg3UVRfMXQ5dUpRa2g2MUJhVXFmUkFvdmViUU00NDdkdFNBYVpBYTlMNUdaUTZvc1VTM240YmVYd3pPQVlZNTVkeFZxNWoySTEwU1VUVEpnN0NEZ2JiMFpXZ0lPMEdSX1dvaXM3X1Q4X0N2d0lkS3hiYUE?oc=5",
-      "fuente": "Enfoque TeVe",
-      "fecha": "2026-11-27T10:08:52.000Z"
     },
     {
       "titulo": "Cruce entre Jota Pe Hernández y Duvalier Sánchez por video de Marcos Calarcá",
@@ -132,7 +132,7 @@
       "titulo": "#LoMásLeído Afectado por terremoto en Manizales solicita a las autoridades más seguridad para las casas que están no habitadas por el sismo 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaThROEx6N0JGV1VOdnhwLVFZcVA1d2phT3ZVaXlPdEJOMG5BaXhNY2V3bTAzcFh0WkllX0tPYVI2blA4QmZrTXlFdDJ5b25xN2QwVHVnQW1aQ3BxVWhBUXcyZ2d3cDlfUUdJTVNqdHF0YXNNRktDVUtaeWtHT3ROOXo1MFpXdXJUUEVTZFFvd2h1RjFRLU8xOVlpbFdzLWZPNUxKZjgxeS1tQVljbDVTVWc4cWFtOVlGdXp0clhyVmQtRTd6LUtwYlBLNHdKZVdDeEFZUjdNdVVKUU01dWVXcnhvaGVNX2pYazAtU24zbHdNOGtxa2c?oc=5",
       "fuente": "Facebook",
-      "fecha": "2026-11-22T01:01:21.000Z"
+      "fecha": "2026-11-21T08:00:00.000Z"
     },
     {
       "titulo": "Levy Rincón arremetió contra Deicy Jiménez y Vicky Dávila; dijo que se les “acabó el show de los sexocontratos”",
@@ -196,7 +196,7 @@
     },
     {
       "titulo": "Mateo Hidalgo, representante a la Cámara por Caldas del Centro Democrático, niega que el ministro de Hacienda le pidiera hojas de vida o le ofreciera nombramientos 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
-      "enlace": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWEpQa1VNUHB2RXVhZ2VHeXkzRUhxNnRvWEo3Q3NZQlpwNjVueVRfVE5RcUhJSjVVSklpVnJQQkVGbkVzcHlGamUwOVdTRnFQdWptY09NaHBfZTJ2UjcyVmpfS0JXODE2MVRrck40MmNXdWcxMGN1M194VXJjb2pqVnNURWJaTG5pS1RaREE4VjVPUFFQYnN5QWdfbWIwS3dGaW5TMTJEenY4Wm1sc1ZEQVlucloxWGotbDJrTUgzUTI3Uk9OSjhWdm9RcXUyRUhjb1dJYmxyUjRSd0x1X1R2NktfRnJPMjNyR2FWN0lvcw?oc=5",
+      "enlace": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNd0NmN0ZxWFNwN0hIdm5CQ1hMM0VERXZHMi1hbnZmRWRfUHNZRjU0MFRaQ1E1RUhCZW1oeG9lUjBtSTdSS3pEbkNjUXdaS3JHaVJ6XzdXaHR5ZXlnOTl0TVp5UEJ5RElMNi1fTW90dHZPMGRPZTNld0F2TkREUVI4LTBMTjhzZ0gwS1c4RTBjMi1scmMyb1VMU0pIeGlQVlZoRU1WX1F4LVFCTjhNNXpPbDFLNTNocWk1LTNlcVdmWHc1MGFZNndlSGJ0TDFTbDdDck9oclNyVmkzVUhfMkFBTk9OZDh2LW1tcG9Ma0tB?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-05T08:00:00.000Z"
     },
