@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T04:34:39.030Z",
+  "actualizado": "2026-12-05T13:56:24.360Z",
   "canal": "UCn5ZEYfPJF_D84XFS0u434w",
   "noticias": [
     {
@@ -25,6 +25,12 @@
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY3dVWGVtMnlTMDdfRHZHOXJBd2x1X3ktWEZWcTFpejJxZDNxcTByU2hfa09QR2UtTFBXclptWHlOZlhrbmF6Z2FGSmdhS3E5eEFBZXh2TE9NdS05Vjc1STZjVC1xY3g0VzFwc1FMVkloOFpjajRCd0FmMEhFQ1hHSHV0T3FQOC1CQkRSUWdyYWpzbEhDWFdqTXFlc2pBRE5tdm5hb9IBqgFBVV95cUxOMHVjT1hQd1dyS3dBNTRPU1h6MXJiLUphQ2tqOS1HRzZONjUtVlJzRmVjWnRoNEh1NGxyVEtmTUxVcHBXNHIxZXFBd2xyXzU4ZDhGNHp0d2RpNm9qTkVDc1NOeWhWYlY2NWk4SU9wOXgzRDByQjVEZ29iOTZ0b2x5Ujh5M0t4STJUdHRLSE5ndHpKeUxTenhNX1NEd0RQVUFoQURJc2pJaW53QQ?oc=5",
       "fuente": "Pulzo",
       "fecha": "2026-12-04T13:26:02.000Z"
+    },
+    {
+      "titulo": "Nace el Partido Republicano en Colombia y redefine su tablero político en el Tolima",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJ4V2RZVEQwOHF6S0RwWnp5RWxXZ2xLTS05VzJ6X21aTVk3OFhSNnZGUXNqcWFmWW4wUWplWGxjWGFzTjI2SmZWeVh6Y01ZSngtczVSZ3BBc2xTbTlDWk5qc050WVc3alBUZ3JSSG9VaGFaejhMelYwWFo5bDJKRzlkREUxQ3prNG5fYXVtbjdjNDN6WnJIcnlab1p2ZXVvRkNDbWFoRnhRbGk30gGyAUFVX3lxTE5HcDFuQk43TG4zOXJhbXlfZ0JDYWQwWUhVZFM0aG9wVmFnWEdTZ0YxV21zWnRmOVRZVGNDQThyNzg3UVRfMXQ5dUpRa2g2MUJhVXFmUkFvdmViUU00NDdkdFNBYVpBYTlMNUdaUTZvc1VTM240YmVYd3pPQVlZNTVkeFZxNWoySTEwU1VUVEpnN0NEZ2JiMFpXZ0lPMEdSX1dvaXM3X1Q4X0N2d0lkS3hiYUE?oc=5",
+      "fuente": "Enfoque TeVe",
+      "fecha": "2026-12-04T12:19:53.000Z"
     },
     {
       "titulo": "Nueva corriente “Somos Pacto: la Nueva Generación” impulsa debate y reforma interna en el Pacto Histórico antes del congreso",
@@ -135,12 +141,6 @@
       "fecha": "2026-12-02T17:55:00.000Z"
     },
     {
-      "titulo": "Nace el Partido Republicano en Colombia y redefine su tablero político en el Tolima",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJ4V2RZVEQwOHF6S0RwWnp5RWxXZ2xLTS05VzJ6X21aTVk3OFhSNnZGUXNqcWFmWW4wUWplWGxjWGFzTjI2SmZWeVh6Y01ZSngtczVSZ3BBc2xTbTlDWk5qc050WVc3alBUZ3JSSG9VaGFaejhMelYwWFo5bDJKRzlkREUxQ3prNG5fYXVtbjdjNDN6WnJIcnlab1p2ZXVvRkNDbWFoRnhRbGk30gGyAUFVX3lxTE5HcDFuQk43TG4zOXJhbXlfZ0JDYWQwWUhVZFM0aG9wVmFnWEdTZ0YxV21zWnRmOVRZVGNDQThyNzg3UVRfMXQ5dUpRa2g2MUJhVXFmUkFvdmViUU00NDdkdFNBYVpBYTlMNUdaUTZvc1VTM240YmVYd3pPQVlZNTVkeFZxNWoySTEwU1VUVEpnN0NEZ2JiMFpXZ0lPMEdSX1dvaXM3X1Q4X0N2d0lkS3hiYUE?oc=5",
-      "fuente": "Enfoque TeVe",
-      "fecha": "2026-12-02T05:59:15.000Z"
-    },
-    {
       "titulo": "Magistrados de la JEP protagonizaron fuerte choque con funcionario del Ministerio del Interior por celebrar recortes fiscales: “No venga con cuentos”",
       "enlace": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOVmRITXJITVNYbjdZR3JKdUVnNlQ3TUFVWlJXTDk4M3RISGJ5UjhKNDV3RXE0WVdsR2NZRW9sVlJuQ2s2YVJwWFoyOWtLdDlfQ05WUEpQMXFpNC1HRDVKanFMYUR1VDhYUjhYRzRON1psZ2VQY1JrekRuaTBvQ0F3NjNvNVFhR1E5VFFRa3F4WGpUMUpWRXBxUnJhZDZXSUhsWHNyX3NIeDk1X0ZrNmJzSUYwSWhCb2EwczZhNENsYUE0endIN0h3SWtpdWM2c3o4WmE1bkRsTUg1am55RW9mbUxtbHgybnVuajlHV1VacUZSRFZfRzNOZFM1T0JJQjhTOE9jSGduT2xLUDNjdnktb0JNU0RSWDhfa3llRlIxUDNRM2JRN2hQMnRTTlM0S3V1RDJKdjhn0gG2AkFVX3lxTE5WZEhNckhNU1huN1lHckp1RWc2VDdNQVVaUldMOTgzdEhIYnlSOEo0NXdFcTRZV2xHY1lFb2xWUm5DazZhUnBYWjI5a0t0OV9DTlZQSlAxcWk0LUdENUpqcUxhRHVUOFhSOFhHNE43WmxnZVBjUmt6RG5pMG9DQXc2M281UWFHUTlUUVFrcXhYalQxSlZFcHFScmFkNldJSGxYc3Jfc0h4OTVfRms2YnNJRjBJaEJvYTBzNmE0Q2xhQTR6d0g3SHdJa2l1YzZzejhaYTVuRGxNSDVqbnlFb2ZtTG1seDJudW5qOUdXVVpxRlJEVl9HM05kUzVPQklCOFM4T2NIZ25PbEtQM2N2eS1vQk1TRFJYOF9reWVGUjFQM1EzYlE3aFAydFNOUzRLdXVEMkp2OGc?oc=5",
       "fuente": "Infobae",
@@ -249,6 +249,12 @@
       "fecha": "2026-11-26T20:29:20.000Z"
     },
     {
+      "titulo": "Abelardo De La Espriella anuncia primeras medidas tras ataque terrorista en Chocó: “Los vamos a encontrar”",
+      "enlace": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOGVMeG9Db3RrMUdUcHltZU5oV2ZmOW9HSzFPdDNfM1ZuZGJXclpyVi1DY2h1S1pXZUc1Sk1JNWRZQVRsSFNEVlhWLW10RUV6RXgtdjVCeVRjQlc1MGJ2NEc5OU12czZoc3dmQnhSaHdHRFRsSGp6OWxjYzByQ3lKS2hRUHQ2a21XZ2ZRUXVJbEFIVzZlS1NkRjdjNjBPWGFFNlBXN1g5bTFwQVJ3OE13a2pKc0E4enpUQVRabW9JcG5aN3pRQ09DY0lNdE1FVW9FcDBidk5ycm5XZ3FMczM2ZGdieVVPblnSAewBQVVfeXFMUEJ5dlVfbnpPV0VxZU1ZdU1vWkt6b2N6aG1oVGpzdG5HVjVhelhOQVpUSy1DZTI1VHdyQjQxTDc4S013R0xkWEt1OXNwYmdWemw2ZjdRcTFoNHRYQWtuTnpuY21jYVBRQ1Q2UEJxYlp4RzM5cW13ajhXd3VUYlVub3ZZY1lFSTBNcGZrN2p5VkVCdk9sNFd5ZEJBOGNJMlNTS3NzM25mLWxUQmxxUTRMdFJScmdOcGR6dFpqa3c3N05yQlZlejBnVU9tdnNSSG1zRE13U2tocVJXSVZ5eHZhLUVjOWQzdEFackRXV08?oc=5",
+      "fuente": "Revista Semana",
+      "fecha": "2026-11-26T20:05:18.000Z"
+    },
+    {
       "titulo": "Jota Pe Hernández denunció presunta alianza entre Duvalier Sánchez y alias Marcos Calarcá",
       "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZi03cW1VdHJtTGNrVlUtVFJEaS1yOElzLWVIdmJZMkdPUGcyMlZPTlNrTUE4aVU4ZTh5MUxReUtpQ1dodFBIRlNqVGljWm5xX0RnQWM4SGZublhBd3N2Sk5vNUlUU1ZlbHg1UGdHLUZOTmFFR2xYN0ZTV2dKb2c1eUdHU2p6dGpVM2pPWVpwb0s2Yi1JMEVjZ04xN3ZjSFRSSFc3MThLSUJ1VmVnbGZoWE14WGNBX21NZ0NXbU04bS1XQQ?oc=5",
       "fuente": "Ke se dice",
@@ -303,13 +309,13 @@
       "fecha": "2026-11-23T08:00:00.000Z"
     },
     {
-      "titulo": "#LoMásLeído Afectado por terremoto en Manizales solicita a las autoridades más seguridad para las casas que están no habitadas por el sismo 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "titulo": "#LoMásLeído\nAfectado por terremoto en Manizales solicita a las autoridades más seguridad para las casas que están no habitadas por el sismo 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaThROEx6N0JGV1VOdnhwLVFZcVA1d2phT3ZVaXlPdEJOMG5BaXhNY2V3bTAzcFh0WkllX0tPYVI2blA4QmZrTXlFdDJ5b25xN2QwVHVnQW1aQ3BxVWhBUXcyZ2d3cDlfUUdJTVNqdHF0YXNNRktDVUtaeWtHT3ROOXo1MFpXdXJUUEVTZFFvd2h1RjFRLU8xOVlpbFdzLWZPNUxKZjgxeS1tQVljbDVTVWc4cWFtOVlGdXp0clhyVmQtRTd6LUtwYlBLNHdKZVdDeEFZUjdNdVVKUU01dWVXcnhvaGVNX2pYazAtU24zbHdNOGtxa2c?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-21T08:00:00.000Z"
     },
     {
-      "titulo": "#LoMásLeído\nAfectado por terremoto en Manizales solicita a las autoridades más seguridad para las casas que están no habitadas por el sismo 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
+      "titulo": "#LoMásLeído Afectado por terremoto en Manizales solicita a las autoridades más seguridad para las casas que están no habitadas por el sismo 🔗 Encuentre el link de la noticia en el primer comentario 🗞️",
       "enlace": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNaThROEx6N0JGV1VOdnhwLVFZcVA1d2phT3ZVaXlPdEJOMG5BaXhNY2V3bTAzcFh0WkllX0tPYVI2blA4QmZrTXlFdDJ5b25xN2QwVHVnQW1aQ3BxVWhBUXcyZ2d3cDlfUUdJTVNqdHF0YXNNRktDVUtaeWtHT3ROOXo1MFpXdXJUUEVTZFFvd2h1RjFRLU8xOVlpbFdzLWZPNUxKZjgxeS1tQVljbDVTVWc4cWFtOVlGdXp0clhyVmQtRTd6LUtwYlBLNHdKZVdDeEFZUjdNdVVKUU01dWVXcnhvaGVNX2pYazAtU24zbHdNOGtxa2c?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-11-21T08:00:00.000Z"
@@ -327,12 +333,6 @@
       "fecha": "2026-11-19T08:00:00.000Z"
     },
     {
-      "titulo": "Defensa de María Claudia Tarazona le contestó a Gustavo Petro tras anunciar denuncia en contra de la esposa de Miguel Uribe Turbay",
-      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPM1RtNGczWXBGYlAxaWZ5aE5rcXJhQU43YzZNYUVodzJNeGUxYmhfbTJsNVpUZ3UybGptSXFqMEV1TkNnanVla0JXQW1pZGx5a3FjNElQbDJ5eWtrVHZxRFdZQlpGNHVMWDZOVXBPY3pWVEktMFFRQ0FWa3Q3dFBHQ1FLQlFZdC05WDRoNDV3R201TEtyOExhYnZmcnRpRndsbTN4T3luMDhTdFE2Y05JZXUzd0IzS3BaVVJmemZzSWFrZUV2MjlVcUNNd0NHay1wQzlNZzlxZXhHTzNWTjlieGNTcnRnaGVKeE9CNXRQS2ZNSUJZRDhMSzRoY3ZTelA4NlgtaXRTd1hUYWvSAZACQVVfeXFMTzBZQThURTU4TWpCQU4xOXEzcGRDU3VIX2hTZnpWUVh3RU9BRzgzVnN3cU5TbU1PbVdZWjFPYUVxR0NBYzNrOXgtdGxZXzk0WEdxNWl2d2tKQ0E4M200UzE4UERSZ3JHQzE0RE5NX0I4emhOeG9lbkhGa0NWcWtVODBrTmw0M3Z1bVIwVWd0cEJtenFqcWhWNW0tTVg0QVpzZ056ak9zVWFwczZjNlpMU19Uc1ZOTS1nbTVKTkxIUzBVMzV6bmR6T3ZseXNaNWdXTkQ0SHJBWnAyV1dCMlBRNGRoWmRhQl94ZVU0M3hPNGF0RDFPR2pjUWZoVDk3d3JYV0xhOUxTdDZQVk5iQmJXYno?oc=5",
-      "fuente": "Revista Semana",
-      "fecha": "2026-11-18T08:00:00.000Z"
-    },
-    {
       "titulo": "¡Jota Pe Hernández quedó con las ganas de imponerles otra multa a los colombianos! El congresista Hernán Muriel le frenó la propuesta y evitó que los nuevos conductores tuvieran que pagar otra sanción",
       "enlace": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQMERiRC1IYnJkSklvUE0tLU5HTUpWcC1TSnhMZ1ZWTEotanBYdkRfeDFPWlVubUVFYlh5WGNKMlVzRVdRYWxlTTB1T3VnVXc4NVcwWmlzVkpiM0RJSHpVSWNXQ2J6T3M5T0NQcFJmRVdONzJBTTVaMDY0U2JPM2RyNldpOTlLcXJldjEtbmdFbGw5aWozY2d1MmV1cmFONFVDOVhFSGN6TGdBVEdnVmxRUzBxZFpnZjZIMUhEQWk1N041dkh1eUVORmd5bWM4a1ZRX2ljLVVsSk5ZMWpiNUs1dG5iNTVkOU1HcXhVZDdGN2VGTTktLU9tYnF1RElGbWlEX1JDTDBMOGRZZkwwN2hua0dFT2RXcFg1R3Rhd2s0N3ZhQTE2Qm9GcGxudE9qaWtITE80clhncFRMNnUtTkE?oc=5",
       "fuente": "Al Punto",
@@ -348,6 +348,12 @@
       "titulo": "¡Mientras miles de escuelas esperan reconstrucción tras el terremoto, la Ministra de Educación de Abelardo pide que le recorten $386.173 millones del presupuesto educativo!",
       "enlace": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNejdfY3FldVhLcnRDRnRUdkM5aS1sRHBvZXNPclVIU1NybHpTZldwNTh3blFJN3ZQSGNqd0d5aXRfSWtoRmE3NWFyZm0tMUNZWElldUtzbmFaQzI5SENLc3Q3Q3Nuc2hhYWwxWTM2MVhJb29DdlBvQk9JVVhXWUVZQzIzNURacUxnUWNYQmF1UllCMWZpZ3JZYVRhTDcyYXgxSjBkWGZLZE0wM2plZmE1QTlDYXNZdGZuVEltSXotNGIwLTNRWXNGZHZPSW1QNDZ0U0NZcS14T1lxMXJSak81OXpDTjB6UVRFeFF4TXJyT3QtbEczZFJmeGlpTlhIbXd2ZUpJMUJJOUhROWRfbU9lcnJ3cE5nQXNBZDVTbA?oc=5",
       "fuente": "Al Punto",
+      "fecha": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "titulo": "Defensa de María Claudia Tarazona le contestó a Gustavo Petro tras anunciar denuncia en contra de la esposa de Miguel Uribe Turbay",
+      "enlace": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPM1RtNGczWXBGYlAxaWZ5aE5rcXJhQU43YzZNYUVodzJNeGUxYmhfbTJsNVpUZ3UybGptSXFqMEV1TkNnanVla0JXQW1pZGx5a3FjNElQbDJ5eWtrVHZxRFdZQlpGNHVMWDZOVXBPY3pWVEktMFFRQ0FWa3Q3dFBHQ1FLQlFZdC05WDRoNDV3R201TEtyOExhYnZmcnRpRndsbTN4T3luMDhTdFE2Y05JZXUzd0IzS3BaVVJmemZzSWFrZUV2MjlVcUNNd0NHay1wQzlNZzlxZXhHTzNWTjlieGNTcnRnaGVKeE9CNXRQS2ZNSUJZRDhMSzRoY3ZTelA4NlgtaXRTd1hUYWvSAZACQVVfeXFMTzBZQThURTU4TWpCQU4xOXEzcGRDU3VIX2hTZnpWUVh3RU9BRzgzVnN3cU5TbU1PbVdZWjFPYUVxR0NBYzNrOXgtdGxZXzk0WEdxNWl2d2tKQ0E4M200UzE4UERSZ3JHQzE0RE5NX0I4emhOeG9lbkhGa0NWcWtVODBrTmw0M3Z1bVIwVWd0cEJtenFqcWhWNW0tTVg0QVpzZ056ak9zVWFwczZjNlpMU19Uc1ZOTS1nbTVKTkxIUzBVMzV6bmR6T3ZseXNaNWdXTkQ0SHJBWnAyV1dCMlBRNGRoWmRhQl94ZVU0M3hPNGF0RDFPR2pjUWZoVDk3d3JYV0xhOUxTdDZQVk5iQmJXYno?oc=5",
+      "fuente": "Revista Semana",
       "fecha": "2026-11-18T08:00:00.000Z"
     },
     {
@@ -475,12 +481,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMHU3bDZNWFZNZE94MWdCQzFINlhTdVVicHg2dktUaEFmbEVJYVZqZnVYOFpscFdzSFZyUnJhbllYMTFWYm9pR1BfMlhOekJRcFp2TDdDMjQta1JXRWxkS0RsNFNfVVFsOUlCTzlBcFVIZGVnclNVU2NwcXpxSTJBZDc5dzZwWWhDdVBFM1BSMUk1d1V5V0JHeGZadHhKcGdrcWd5RTBWVEFkZEVhT0hudDhMTEp1Zjk4TDhiUUpYMnBDYjNNZW5WVVBGQXo3blNxUFRXc2E5UWZ2SnFqM2tvUUR5a2U?oc=5",
       "fuente": "Facebook",
       "fecha": "2026-10-31T15:52:49.000Z"
-    },
-    {
-      "titulo": "“Un p3rr0 como p1tbull con acné”: Matador se burla de Jota Pe Hernández",
-      "enlace": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lTEZqUEFmQ3ZpRGMyVS1xRUtUemlkYVU4WUh2SHlMQUxXbGRSQnE1elVHeU8tcDl6eUM3N3RMOG9OV1NZSW9nQ2NFcno0OXRJeG5ZLTZid0pRNEJ2dm9wUjFUYTVVaFE?oc=5",
-      "fuente": "Chica Noticias",
-      "fecha": "2026-10-31T07:00:00.000Z"
     }
   ],
   "videos": [
