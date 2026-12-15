@@ -1,12 +1,54 @@
 {
-  "actualizado": "2026-12-15T03:00:32.970Z",
+  "actualizado": "2026-12-15T23:34:04.181Z",
   "canal": "UCn5ZEYfPJF_D84XFS0u434w",
   "noticias": [
+    {
+      "titulo": "Jota Pe Hernández amenaza con tutela a Gustavo Petro por acusación",
+      "enlace": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ1pRcTczei1iYmtTVUptY01fenoxbGhRTGhPbW1SR0g1Y2NGd0dmZU1HOHVZS25vNjhwaF9XVXkxeDR2UVdoUl9UQ2lLYmpOb1lSNHh0RzVFUGtKc3NOcnExWmp4SE1fNko0YWhxaVBMR2NJdVBiSGxVLTcxaHY5RGZacGJHS2tESDZWVXpRU1NTR0FtTDZfaVlKblIyQ183Nk5PWDFZM0w3MjFPd1E?oc=5",
+      "fuente": "Dosya Haber",
+      "fecha": "2026-12-15T09:35:40.000Z"
+    },
+    {
+      "titulo": "Las bolsas europeas abren a la baja por las dudas sobre el sector",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdGFrUFFPZC1VWFNVSkk3TXZEblB5UkdpcmZ1NXd0N0pjRlg5dVU0eWl1alFha3prdElmRUlUMXg3c2xIbEZmd19SRGFKWkxtcDJBcDdnT2FoS1pCLUxESVZtMEUxdGhHeHFVN0dtMk1Ia3lmSXF1WlRPd2d2dHJMeUp4T0FNREJXOWZmMU9nVnhFT1IyblhWR0p3YThnYk5NR2hhdmZMUDh2aGRW?oc=5",
+      "fuente": "Dosya Haber",
+      "fecha": "2026-12-15T09:35:39.000Z"
+    },
+    {
+      "titulo": "Falla técnica altera las emisiones y plataformas digitales de",
+      "enlace": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRk05WEhtX21KWWd4c3I2Q1UxN1FuU0F0Ymh5U1ZleHV4MWlMbFQ5NUZ0ME9vMU11bzFFOUZNaGRGM19uUFd1QTFCT3g5UHhHVVd4WV9kM1pJbllXeldKYXRxQzFZWm43eW0tbEZOdFlyNVZtdW1qZUlFZnl2LXUzMjB0Y0hUN00tQmNpT0ZzV1dHNS1zcXdzZVpobm0wSHo0Tk15UkNWTQ?oc=5",
+      "fuente": "Dosya Haber",
+      "fecha": "2026-12-15T09:35:32.000Z"
+    },
+    {
+      "titulo": "Detienen a un concejal del PP en Ribeira en una operación abierta",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPS3pGYVV6YV9OTkZaeF9BcHVOZnF3N2MzRm83Qk02YTNhWXAwQVNyYkI1ZTBDb3hXRXJkVURaTnJlbldfZ0RWVHNmQ3NhUUFRZ3N3M1ZKSHA2VUJYSW9fLVlsdi03ejdvWnpsMmI2UnhxT3lkMW1OQ3ZzcnNNMk90SURLalNKVEZ4TjFyYzE4Uzctd1hCdmhLdU0xN0lCUWppVWhTMWQ1aW9feHpz?oc=5",
+      "fuente": "Dosya Haber",
+      "fecha": "2026-12-15T09:35:15.000Z"
+    },
+    {
+      "titulo": "El senador cuestionó el mensaje publicado por el expresidente el 6 de diciembre y expuso los argumentos jurídicos con los que solicita una rectificación pública",
+      "enlace": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcm9qZWd3ZW1jNW1nRE0zcS0yR05Uakoxd0dScV81VkE0X3pYNEdfWThkZG8xN2EzRnhZR2o4UVNITzdJY2tjLXR5WlNGUTJxY1V4UzNLQldQZlozZzEtVTI5WTA4VDBMTTBDX3EzX0pXLXIwNmt6NjBmTVVNN084QkpRZG5iM05ZUllndEtwZktFYVdXU2UwTU1JYmYzeE5uNzRWZWtfb0NKcXZhWXo0amxXVEhKTTVoLWhlb0ZJeWRXYk1rXzdQZWoyQTVDeno5Znp3emctY0FMY0NJNkpXZTI4UQ?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-15T07:41:43.000Z"
+    },
+    {
+      "titulo": "Jota Pe Hernández advirtió que acudirá a tutela contra Gustavo Petro si no se retracta por acusación de acoso a Deicy Jiménez",
+      "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPa01TM0lPVHRiUlFCUkY4ekFxRzNMZFl0S0xyaDE0cXUwNHRpTlRDYmpEbXpMNHBENS1TMEhqSkpyZUFGWnB4TGp3cWNNYmx4V2pvSmEyMkcwazd3ek1vSUZVOXZRQURzQ3pNeEdXOWhRekFwRVlMQVAzMkhpTFlIWE1xQlJGT2tDNnBuVmw0ZjFkTFR5MWdDeXlqM1ppSTRYQXFpZ19KQjAzZDJMUVhyOTBlVnV4WDUtYWVDeGVPSXVxd3htdTk1bXN6TmRXaWxNdURwLURTc1pFc1laVmt6d1laTHlHa1R0NGRyN0JqTUd1Z1V5X0ZRU3JpQTBBVEnSAZoCQVVfeXFMUHJiVGtKUTNFRWJXQjhKV3dmNjJjSmpGNDludGExU216bUhlTDlpdVg1Ukhsd0tsNHhMUDEzQVpSZDJUMmpYMU5veTVSWVdOR3ZDa2Rld0Q3NmpBelF1a0dXYjZPOGQ4WFBLbEVuYmkxOHZlbFNuMjF1WVdaMVhLYk5oU3JMZ09qQ3QwS3hNaHV1UlZGZEdmTnJUcTNNUFlWYVkyN0tqSzdyS1cyRktaN2ctRHVmU2pqRWRPTzE3OHo4ZjJPUVlSSDJWUWlaTk03dFZNRjZHRVpYTENqUnpwNmpKY1ZfWTBlV2RfbmJ0NFIwcjBPUms3MFNFUFp3enVqcndkcTNsY0FmRlIzM3NkNU5yeFFnMHVZWkNn?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-15T07:32:00.000Z"
+    },
     {
       "titulo": "Por supuestas “diferencias”, exministro Sanguino renuncia a la Alianza Verde junto a otros 31 militantes: ¿qué pasó? | El Colombiano",
       "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSEt1X3pCbTdOYlRfal9BbGpLcUo1Y2t5cGxXS2wxTm9hajc2WGlVNnVXTGsyMEpnbGxpR3h2YWhHeUVPSS1BSWVOUGhYSlB4bEh3OUdQa2pKSG1HSWxTYXU0b0xvcENSYnU3TFZVel9SRnpSZnVIbUZ4MGVUbDhMOTVUNG15VjVlSGkwUkRyd0V0aW1vbWd1Z1Q3djNfemZoLTBCVlBMWEpYVURBV1NFZdIBtgFBVV95cUxPeFBhYzhnb3hCMEpucHZlLURYbUdCazNJS0JFRGM2RzE2MkM1eWIwRXVuemhfeXVnV0ZyR2hXdXlrcF93V2RsUHMtNXR1dGhOZjdyZG9QVzNHaUNZWTgyVlNLQlBsci1CRENaZ1cwN0ZMZlhUaUFLNmJwOEN2aHhXVXRIdGdJMkRMX0JLeVVhTDNIMkhQYmpxamp0cVlOSy1zVUoyZHBGYmY4SVgtNk91TTZLcTNVQQ?oc=5",
       "fuente": "El Colombiano",
       "fecha": "2026-12-14T21:01:35.000Z"
+    },
+    {
+      "titulo": "Nace el Partido Republicano en Colombia y redefine su tablero político en el Tolima",
+      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJ4V2RZVEQwOHF6S0RwWnp5RWxXZ2xLTS05VzJ6X21aTVk3OFhSNnZGUXNqcWFmWW4wUWplWGxjWGFzTjI2SmZWeVh6Y01ZSngtczVSZ3BBc2xTbTlDWk5qc050WVc3alBUZ3JSSG9VaGFaejhMelYwWFo5bDJKRzlkREUxQ3prNG5fYXVtbjdjNDN6WnJIcnlab1p2ZXVvRkNDbWFoRnhRbGk30gGyAUFVX3lxTE5HcDFuQk43TG4zOXJhbXlfZ0JDYWQwWUhVZFM0aG9wVmFnWEdTZ0YxV21zWnRmOVRZVGNDQThyNzg3UVRfMXQ5dUpRa2g2MUJhVXFmUkFvdmViUU00NDdkdFNBYVpBYTlMNUdaUTZvc1VTM240YmVYd3pPQVlZNTVkeFZxNWoySTEwU1VUVEpnN0NEZ2JiMFpXZ0lPMEdSX1dvaXM3X1Q4X0N2d0lkS3hiYUE?oc=5",
+      "fuente": "Enfoque TeVe",
+      "fecha": "2026-12-13T22:02:46.000Z"
     },
     {
       "titulo": "Procuraduría formula cargos a exembajadora de Colombia en Haití por presunta intervención en política durante entrevista",
@@ -177,12 +219,6 @@
       "fecha": "2026-12-07T16:16:44.000Z"
     },
     {
-      "titulo": "Gustavo Petro afirmó que Jota Pe Hernández acosó a Deicy Jiménez y el senador le respondió: “Desesperadamente está calumniando a otros”",
-      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTnN0dWhiaHo5SjlWSUNwV1ByS28yai1GMmNYcXlJaTJUX05zdTRMaEVla1ZKOUJ2MzRnZnZaRTN5YktvZmxYNTZpMkhTMmp5U0MxbnplTVI3NFMtR0Uza08wSy10M2JHQ3I2ejVjNHpPV2Q2SWx6LTd2S3B5ODgtWTZ4em1GdVA0ZFAtdUVCcm16TG90clp0WXc2WGMzbW1IRktYSnl0UDlUSXNZVHV3MWU3M05hc25EX2RPOXN0dHhINE56a1lrOUg4ai0xR0RLUmZ0bUkwVnJBNmFDcXo2YXB6ZFpYTWl2M0NmeUtacU9CTGRjMTJYOS1SbFpuS0xzZkJVd1BjUzbSAaMCQVVfeXFMTktLMHM2MHNzeEVrOTNXWnhfVkRSRGFqVzZ0SGV6NGVmbU5DcTVnVVJsNXlwYnQtVzNDdFdYNkdhRVRZTHEtY2J5eGNYR0hvbUxhaWxvVTd0cjA2UVNNVHpOWUpaRkZRNWlVWi1teUFCbnhRV0dUcGhrN0lLRmhYQ2RPc3A3QkdtQUNaVVptOHFEN2p2SE1IaENqS3FfSUNVUTJRS3g1RkptY0pIanVUTnBCaFV0REFGZlJiQWxWZkZqaTNOdThOOHBfSE5wTEptRDVXM2Jrb0RmRTNhUXo2bUtqa3p6bkRPWVVqX21LWmVOSDk2cnBYTHh5OGJWazBfOWV1SVpGNGsyZXNjS1ZtT24yUkUyUjdZYlVtR1dtbWF0d3Vr?oc=5",
-      "fuente": "Infobae",
-      "fecha": "2026-12-07T16:01:00.000Z"
-    },
-    {
       "titulo": "Jota Pe Hernández denuncia a Gustavo Petro por presunta calumnia agravada ante la Fiscalía",
       "enlace": "https://news.google.com/rss/articles/CBMidEFVX3lxTE43TkZRWGVZMXZNT0tyZVJxT2MydFA4SzBOYWhBdzhGMDRqcXZSN3RXdHlITVVfWnRjZmg5MVpJUmVPRDIzcXgxZkZxRVk4Y0dSYVZOZWNubVg0b1JHdTE1RnAtRi1teXpTOGRfRi1GTmN5MnRo?oc=5",
       "fuente": "Chica Noticias",
@@ -231,10 +267,10 @@
       "fecha": "2026-12-07T10:52:10.000Z"
     },
     {
-      "titulo": "“Nunca amé a Deicy”: Petro responde a críticas sobre su intimidad y niega vínculos",
-      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR09tZ0pUVnpoVXM4TDZtSEhCOVJNb05YeVdtWUQwVEc4NExPQlBuWlh1YlRHUlF5Z2duZkVSRHZvUzJUczAyUXAzcGR6UG5FSFhRY2lNMUV3ZjZCenhtWlB0TEdKUlN1SzhENl9IUWtoSnhBR2lJVy1EZFJSNGNwOEFuWUM2c1pkTjBTR1k4d0lUR1J3dktOcVo3MU9vVnpfNWdmQlhmZVAzRzRJajdkQ0NUMHNfU1pkQVFUME9wT1hxQdIB3AFBVV95cUxNZ1diOE9hblpsN0dna1VhYUMxVTlyY0VCdmhfaTFRSWxoOHUtd2xxajRMLXcyNmZDOWU3bGxzcG5kUHJaWG1OUmZWU1BQRVQzdUtwLV9JNnZRZXJuTU1xOFdreFViZEJSaVp2Z1E5TEVfemtCN3poUWFWdjdiTHVkc2tRRFcyWHJ5V05HbVgwQnYyLXFtelBsNVBNb0lqMXF6RzNLcFlydU1idTl6STM1a283dVkyMDhVWUZjTHh6RTk5OERXclk1ZmFKR3dHMlBRRG01bDh5Vk1qeHFN?oc=5",
+      "titulo": "Gustavo Petro afirmó que Jota Pe Hernández acosó a Deicy Jiménez y el senador le respondió: “Desesperadamente está calumniando a otros”",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTnN0dWhiaHo5SjlWSUNwV1ByS28yai1GMmNYcXlJaTJUX05zdTRMaEVla1ZKOUJ2MzRnZnZaRTN5YktvZmxYNTZpMkhTMmp5U0MxbnplTVI3NFMtR0Uza08wSy10M2JHQ3I2ejVjNHpPV2Q2SWx6LTd2S3B5ODgtWTZ4em1GdVA0ZFAtdUVCcm16TG90clp0WXc2WGMzbW1IRktYSnl0UDlUSXNZVHV3MWU3M05hc25EX2RPOXN0dHhINE56a1lrOUg4ai0xR0RLUmZ0bUkwVnJBNmFDcXo2YXB6ZFpYTWl2M0NmeUtacU9CTGRjMTJYOS1SbFpuS0xzZkJVd1BjUzbSAaMCQVVfeXFMTktLMHM2MHNzeEVrOTNXWnhfVkRSRGFqVzZ0SGV6NGVmbU5DcTVnVVJsNXlwYnQtVzNDdFdYNkdhRVRZTHEtY2J5eGNYR0hvbUxhaWxvVTd0cjA2UVNNVHpOWUpaRkZRNWlVWi1teUFCbnhRV0dUcGhrN0lLRmhYQ2RPc3A3QkdtQUNaVVptOHFEN2p2SE1IaENqS3FfSUNVUTJRS3g1RkptY0pIanVUTnBCaFV0REFGZlJiQWxWZkZqaTNOdThOOHBfSE5wTEptRDVXM2Jrb0RmRTNhUXo2bUtqa3p6bkRPWVVqX21LWmVOSDk2cnBYTHh5OGJWazBfOWV1SVpGNGsyZXNjS1ZtT24yUkUyUjdZYlVtR1dtbWF0d3Vr?oc=5",
       "fuente": "Infobae",
-      "fecha": "2026-12-06T22:26:00.000Z"
+      "fecha": "2026-12-07T08:00:00.000Z"
     },
     {
       "titulo": "Senador Jota Pe Hernández pierde la paciencia y le responde a Petro: “Está asustado y lo que viene”",
@@ -267,6 +303,12 @@
       "fecha": "2026-12-06T08:00:00.000Z"
     },
     {
+      "titulo": "“Nunca amé a Deicy”: Petro responde a críticas sobre su intimidad y niega vínculos",
+      "enlace": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOR09tZ0pUVnpoVXM4TDZtSEhCOVJNb05YeVdtWUQwVEc4NExPQlBuWlh1YlRHUlF5Z2duZkVSRHZvUzJUczAyUXAzcGR6UG5FSFhRY2lNMUV3ZjZCenhtWlB0TEdKUlN1SzhENl9IUWtoSnhBR2lJVy1EZFJSNGNwOEFuWUM2c1pkTjBTR1k4d0lUR1J3dktOcVo3MU9vVnpfNWdmQlhmZVAzRzRJajdkQ0NUMHNfU1pkQVFUME9wT1hxQdIB3AFBVV95cUxNZ1diOE9hblpsN0dna1VhYUMxVTlyY0VCdmhfaTFRSWxoOHUtd2xxajRMLXcyNmZDOWU3bGxzcG5kUHJaWG1OUmZWU1BQRVQzdUtwLV9JNnZRZXJuTU1xOFdreFViZEJSaVp2Z1E5TEVfemtCN3poUWFWdjdiTHVkc2tRRFcyWHJ5V05HbVgwQnYyLXFtelBsNVBNb0lqMXF6RzNLcFlydU1idTl6STM1a283dVkyMDhVWUZjTHh6RTk5OERXclk1ZmFKR3dHMlBRRG01bDh5Vk1qeHFN?oc=5",
+      "fuente": "Infobae",
+      "fecha": "2026-12-06T08:00:00.000Z"
+    },
+    {
       "titulo": "María Fernanda Cabal revive su famosa frase “¡Estudien, vagos!”. ¿A quién se la dijo?",
       "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRE5EZVlLYnhlUlRDdzNYRzl0OUN2U1Uwek9mV1luWExWOVlsTEFzUEdBd1ZIb0dtTzI1ZWVNVV95d0NzX3BUQmhZaXJXXzU3QlBZZF9ORFpsYTNPRi1WRURoTXdUM091SGF4MVNWRFVkazc5M3NGV3ZRYUZnMmZaQVJ2eHJNOW5IbTFfNnM4dE1YcmRHQWt1T3UwUGVDM0dXUFZsZ0l0ajJtZmtwNWMzdHA0UXhJMnQ3UGFBeHRGTDRacVpaUlFUMTAwMjTSAdIBQVVfeXFMT2MzdzFMOHZQYWxNMHZlRnc5UGJOVjVWdmdhQ3dQZm0xam9vakZNa3BkUjE3S2xFVzYya2dkVkFFLWJCQ2ZWaWd4REdXOUFVd096Z0ZNRTA4ZjhuaDhiVDVPVmhnYVpzZERsdHdwSnJTOS0xOUhEX19JV3hjcDRvVkVMMUhjaVJ2WVdnX2tVRzZqNXA0UmRMMVgxdmJZbW8zMEZ4WWhZaVloSXhSZHRiQUExNXl4NmM2OXdxUGFUS2ZwQVhSaElyUFdHRTNNR3NPenhB?oc=5",
       "fuente": "Revista Semana",
@@ -289,12 +331,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qbkppQU5YSzRrM1I3NzhndVgyblg5RGpRX0RBY1ZqLWxOZDZ1QVJNUEZfUW42OEZOamdncGpxMU9CMzR4Q1FEWE5KcEtnQ3ROVnNxWXJCcUdJQnlwNEhKRGxvVFlnaFg5VnVqQ0hrVGQ3ZXZnR1Z5cGNwT0k?oc=5",
       "fuente": "Estrella Digital Colombia",
       "fecha": "2026-12-04T15:30:00.000Z"
-    },
-    {
-      "titulo": "Nace el Partido Republicano en Colombia y redefine su tablero político en el Tolima",
-      "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMzJ4V2RZVEQwOHF6S0RwWnp5RWxXZ2xLTS05VzJ6X21aTVk3OFhSNnZGUXNqcWFmWW4wUWplWGxjWGFzTjI2SmZWeVh6Y01ZSngtczVSZ3BBc2xTbTlDWk5qc050WVc3alBUZ3JSSG9VaGFaejhMelYwWFo5bDJKRzlkREUxQ3prNG5fYXVtbjdjNDN6WnJIcnlab1p2ZXVvRkNDbWFoRnhRbGk30gGyAUFVX3lxTE5HcDFuQk43TG4zOXJhbXlfZ0JDYWQwWUhVZFM0aG9wVmFnWEdTZ0YxV21zWnRmOVRZVGNDQThyNzg3UVRfMXQ5dUpRa2g2MUJhVXFmUkFvdmViUU00NDdkdFNBYVpBYTlMNUdaUTZvc1VTM240YmVYd3pPQVlZNTVkeFZxNWoySTEwU1VUVEpnN0NEZ2JiMFpXZ0lPMEdSX1dvaXM3X1Q4X0N2d0lkS3hiYUE?oc=5",
-      "fuente": "Enfoque TeVe",
-      "fecha": "2026-12-04T12:19:53.000Z"
     },
     {
       "titulo": "Nueva corriente “Somos Pacto: la Nueva Generación” impulsa debate y reforma interna en el Pacto Histórico antes del congreso",
@@ -351,16 +387,16 @@
       "fecha": "2026-12-03T20:37:59.000Z"
     },
     {
-      "titulo": "Petro se plantó a Deicy Jiménez luego de nuevas revelaciones sobre contratos: \"Nunca me he callado\"",
-      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZVUkFsQTFYa18ycjNoWU5vT3RKUWpxdFlFVW85N0U5YkNIb3hSeXBocTJVYU9VUHJsMElWcUFzcDBuRDh3NnRvVFR4cmdKQlRzOEZ2UFZGSVo3TlhjMjVKOEt3ZjVWV1JwWXRKTVFnRUVRVUhEcU0wS2F5SVd4ZGd6MXk3US1acEVZSUpsd3c3aEJUSGRiYzB4czZtZTZaZ0ZyVFhhZlBZQUVkdUwtd0lB0gG3AUFVX3lxTE1oeUtQenhaZ0UwSk5EZ0ctSjJ2Tnp3ZEJ1S09TbXd1WFlBWl9PcWJBd2JiT05hZElRbllNd2l5YWN1LVdKdlloejdDY3FiU3h6OUlod09wbzk3WGFBUldlZU5qYVhzeEhUNUFpc3FSeWZhVGV3dlNLUXZCNDhJaGp2NXlObF9vbHFXMzNXdEh0cl9lTS1jeXpsTWRueml3QU1vWFNvT05iOXNtb3c3WDAtVG13c09maw?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-03T20:37:30.000Z"
-    },
-    {
       "titulo": "Petro responde a Deicy Jiménez tras entrevista en La FM: “Nunca me he callado ni quiero que nadie se calle”",
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbTJ0UTNMb09kbXlhTmlDeTNpRDZONDJqX21JSzA4YWtSV3VwcmVUa1hTUUxwMWI3VUNOWmo0NkFZSkFEdEo3NURRUkNuZ1U0LXhWTDdSbkxvRENTdWpOa0hzT0d6QTM0Zkc0UjBBa21hQ0hfaDBIX0ZXZ2pMYmxtTzB0OWxMYy1oWDRkR19qVkV4OFFac0lJdWdMdVl2Szh5c085dNIBpAFBVV95cUxQaXVPX1ZKbm50em1WV0JWeE1BRGdWb25Pa2JyNXpGV1gxcFBldGxRUmI3bUFpT0VVdGs2eE4zZDJFQkJzMnpjQ1BrXzUyclpXc0VkM3FneUxIbzAtTkdhc2lQOHp2NnRjS01LVmY5a1BCajFnTlUyVllQNXFucHZQV3BYaGFKREJ4WG9TSXJNSHdfb3BOeVREaFpjc2pMQ09YRHF1Qg?oc=5",
       "fuente": "La FM",
       "fecha": "2026-12-03T18:43:41.000Z"
+    },
+    {
+      "titulo": "Jota Pe Hernández contó cómo terminó en foto con Deicy Jiménez y le respondió a Petro",
+      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN19JNjI0TEhCcHdOQXBqcTF1MzFpS0x5LUp1N0tuRUpBaFd1T1g1ejFjeEt6dG1CTG1nVWM1MHhWa1Jwa2dQM3lOQlEtTGJWa3RTNHNNVV9EZVJWbm1uRnpvUjFWQUl2UXZaTmJZQVloUlh5YzFKZ0VKSlExbHNyWlp3SW1CQ0dSZDF5TXpDTmFrYU1YV0U2M0VRblJxcThkUXlvMGZNOEJjLW5pZVow0gG0AUFVX3lxTE9iTERMMUllVGFJU094Rk5VUDRObUtuOEsxWUdmRW8xT2xIa2w2MFFWb1VxN1hPSzZ3S3ZXeUNJa2pBWEZ3eVI2MVREa3QxU0VhLXN2RjVtY3hEUW5zM3RkTTRTXzdSMDNnV3htZC1vZDNFWEQ1M0t4ejFESDhPd3ZfWmhWUnJtNG9RSk9uck1ubnpyZERrM1ZWcTkzYnJKaHlCUmZOWktEX1poZEN5ZjVHRDBjNQ?oc=5",
+      "fuente": "Pulzo",
+      "fecha": "2026-12-03T08:00:00.000Z"
     },
     {
       "titulo": "Jota Pe Hernández explica foto con Deicy Jiménez y responde a Petro: “Ella lo podrá afirmar”",
@@ -381,8 +417,8 @@
       "fecha": "2026-12-03T08:00:00.000Z"
     },
     {
-      "titulo": "Jota Pe Hernández contó cómo terminó en foto con Deicy Jiménez y le respondió a Petro",
-      "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN19JNjI0TEhCcHdOQXBqcTF1MzFpS0x5LUp1N0tuRUpBaFd1T1g1ejFjeEt6dG1CTG1nVWM1MHhWa1Jwa2dQM3lOQlEtTGJWa3RTNHNNVV9EZVJWbm1uRnpvUjFWQUl2UXZaTmJZQVloUlh5YzFKZ0VKSlExbHNyWlp3SW1CQ0dSZDF5TXpDTmFrYU1YV0U2M0VRblJxcThkUXlvMGZNOEJjLW5pZVow0gG0AUFVX3lxTE9iTERMMUllVGFJU094Rk5VUDRObUtuOEsxWUdmRW8xT2xIa2w2MFFWb1VxN1hPSzZ3S3ZXeUNJa2pBWEZ3eVI2MVREa3QxU0VhLXN2RjVtY3hEUW5zM3RkTTRTXzdSMDNnV3htZC1vZDNFWEQ1M0t4ejFESDhPd3ZfWmhWUnJtNG9RSk9uck1ubnpyZERrM1ZWcTkzYnJKaHlCUmZOWktEX1poZEN5ZjVHRDBjNQ?oc=5",
+      "titulo": "Petro se plantó a Deicy Jiménez luego de nuevas revelaciones sobre contratos: \"Nunca me he callado\"",
+      "enlace": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa1ZVUkFsQTFYa18ycjNoWU5vT3RKUWpxdFlFVW85N0U5YkNIb3hSeXBocTJVYU9VUHJsMElWcUFzcDBuRDh3NnRvVFR4cmdKQlRzOEZ2UFZGSVo3TlhjMjVKOEt3ZjVWV1JwWXRKTVFnRUVRVUhEcU0wS2F5SVd4ZGd6MXk3US1acEVZSUpsd3c3aEJUSGRiYzB4czZtZTZaZ0ZyVFhhZlBZQUVkdUwtd0lB0gG3AUFVX3lxTE1oeUtQenhaZ0UwSk5EZ0ctSjJ2Tnp3ZEJ1S09TbXd1WFlBWl9PcWJBd2JiT05hZElRbllNd2l5YWN1LVdKdlloejdDY3FiU3h6OUlod09wbzk3WGFBUldlZU5qYVhzeEhUNUFpc3FSeWZhVGV3dlNLUXZCNDhJaGp2NXlObF9vbHFXMzNXdEh0cl9lTS1jeXpsTWRueml3QU1vWFNvT05iOXNtb3c3WDAtVG13c09maw?oc=5",
       "fuente": "Pulzo",
       "fecha": "2026-12-03T08:00:00.000Z"
     },
@@ -445,45 +481,14 @@
       "enlace": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSmNMOWVaRVVTS0ZfSHhhYnVVVEFIcGxrZlExRXh2ako0R0NBdjJJcEZ2YmM5TGY1RnJiZVE3M2Z4TUN0ZHVjWlFtcHVDQ3c4cVJhSWNqOS1EX2dFbzBMYmJzU0M5OXZFU0daNzlrT2NSWnZ2SUExRjcyOXNTMlVDb1A1Slo2Qlp1R0tGTXoxcG9UVWVicGYzdU8tOHFoRUlwS2tqU2pTUy1xLWx00gGyAUFVX3lxTE5HRXQ5NWdqNU1tNmw4dGw5TWwzTVBOUjhLSmkxSEJwelRsd0dUd3JQM0xaa3pWdER5YklFM3dMZW14d2gydlI0NjFGUGxqNEtELXltMURuY0lveExBZkpuM2NrWnpVc01uajFSRU90RjZuZXNIT0ZkZTI1Y3ZCOUFIZ2VJeVEwRjg2QmRMcG9ydzAxVkxSeGtydlE2M3I4NE9vNDRfaGMyNkFTeHZibDJhOFE?oc=5",
       "fuente": "El Colombiano",
       "fecha": "2026-11-29T08:00:00.000Z"
-    },
-    {
-      "titulo": "Jota Pe Hernández asegura que Gustavo Petro tendría miedo ante una posible extradición a Estados Unidos",
-      "enlace": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ZUxraW5XZ2d2TnF4NktEWTFhTDVZTGxmcF9nR041R3YydU9xWEJiUHQ3eVFVeHRmOW1SNDN4Nm53aDFlNHhKUUhTRXhBaWlQVmlfb2J2OUFsZldHWks5b1lfNVpqV0l6dDQ0TXlKR3lrSjQ?oc=5",
-      "fuente": "Chica Noticias",
-      "fecha": "2026-11-27T20:58:59.000Z"
-    },
-    {
-      "titulo": "Presidente Abelardo De La Espriella propone el “Salario Solidario” para integrar a trabajadores informales a través de las cajas de compensación — NoticiasBQ",
-      "enlace": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9qUzVlYmVmYkUwY0luYXNfNi0xUlRYY1ZrcFlZZmttcmg2MnRFekhfT2V6OC1fX29MSnVz?oc=5",
-      "fuente": "Howl.Link",
-      "fecha": "2026-11-27T20:12:21.000Z"
-    },
-    {
-      "titulo": "La estrategia del uribismo para ganarle la puja electoral al abelardismo",
-      "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWWlPeWZqMXZ6cHpDc3dwTzctcVJJY2VOSWQzd3UwZEF0Mi1ieEpPcEpyZXZKV0E2OUdfNFA3MmhDb2lBU0ZMUXI0ZkNBVlZ3T2pCZVgtV0xrVno3YldGeXJ0TktucnptTlQtQjYwV2ExMC1pclk0V05aR2NjLWxoMHNmVWRRZGdhRlRwYnh3enBXQnR5eW9fbmRUcS1GTXY4c3NweQ?oc=5",
-      "fuente": "La Opinión Cúcuta",
-      "fecha": "2026-11-27T17:26:48.000Z"
-    },
-    {
-      "titulo": "´Nadie está por encima de la ley´",
-      "enlace": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVlMUG1VbHYxZFlkbUFoUHhhd3pNcEsxTE9qLUw4Zk10bmNjaFZxWXh1Z1RFN2RzZDJmY1NBNVBLcHRrZmRveEJjUjJNc29adkNJZXZCTUJBMXBOUXJ2cElGNnByNTFNdFA2WDR4OVYzSF9sMW0xU3hTRlRpYk4weGZQdmFubU1XbUJaRnYyYw?oc=5",
-      "fuente": "hoy diario del magdalena",
-      "fecha": "2026-11-27T16:05:00.000Z"
-    },
-    {
-      "titulo": "Jota Pe Hernández denuncia presunta alianza de Duvalier Sánchez con alias Marcos Calarcá",
-      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ1dRZXhOSkRsNERKaU42cGhUZmlUQXh2OUVXbkR3UnJOUkxFeDJaQ083Nm1ybjE4RFV2MWktOWJIeUJSQzNjbVJTd1BRREdRd1MwMk9PdDBwbk9yeGxTdzQ2VkpFWmc0YXNEOEkxbTJValk1OFJEaks1SUNaemhXWFd2WV8?oc=5",
-      "fuente": "CW+",
-      "fecha": "2026-11-27T15:20:00.000Z"
-    },
-    {
-      "titulo": "Jota Pe Hernández denuncia presunta alianza de Sánchez en Jamundí",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLUFWUkszX1ZrVDRJZGkxenRBUm9QallWdjBITDRSWXlSdDlLd3Q4SkxKVmMtNTBHdmozVTh3NVlFZnI1eEFMNl8xeWs5MW1tWENuSWxkcHZvYmNpUGxfZ3NicFlybUpYcGx5c21RNUlUMUxadTNCNG5fcWJnblp5bVBVUmI2RXFMVms0cFl3TzJ3akhqeXlXcGRvbDg4c0E?oc=5",
-      "fuente": "Noticias De Buenaventura, Colombia Y El Mundo",
-      "fecha": "2026-11-27T11:16:07.000Z"
     }
   ],
   "videos": [
+    {
+      "id": "ppnUrecF6U4",
+      "titulo": "🔴ÚLTIMA HORA!! ABELARDO ROMPE RELACIONES CON LAS DICTADURAS SE CUBA Y NICARAGUA!!",
+      "fecha": "2026-12-15T13:00:02+00:00"
+    },
     {
       "id": "wEGgbpxvcRM",
       "titulo": "🔴ME LLEGA OTRA ADVERTENCIA DE LOS BANDlD0S QUE SUEÑAN CON INTIMIDARME!! NI UN PASO ATRÁS!!",
@@ -518,11 +523,6 @@
       "id": "XPFzMijAweg",
       "titulo": "🔴POR QUÉ LLORA ESTE PETRISTA ALIADO DEL EX CABEClLLA DE LAS F#RC?",
       "fecha": "2026-11-27T23:19:17+00:00"
-    },
-    {
-      "id": "aJXuMkdTD0c",
-      "titulo": "🔴ESTO ES MUY GRAVE!! EL PETRISTA DUVALIER Y EL EX GUERRlLLER0 HICIERON ALIANZA!!",
-      "fecha": "2026-11-26T17:10:46+00:00"
     }
   ]
 }
