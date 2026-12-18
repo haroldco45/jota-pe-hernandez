@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T07:42:16.355Z",
+  "actualizado": "2026-12-18T14:32:04.858Z",
   "canal": "UCn5ZEYfPJF_D84XFS0u434w",
   "noticias": [
     {
@@ -485,6 +485,11 @@
   ],
   "videos": [
     {
+      "id": "RrLLVUH4G1Y",
+      "titulo": "BUENAS NOTICIAS PARA LOS HÉROES DE LA PATRIA!! LOGRAMOS PROTEGERLOS DE VARIOS lMPUEST0S!!",
+      "fecha": "2026-12-18T13:12:03+00:00"
+    },
+    {
       "id": "c_8iPO842v4",
       "titulo": "🔴VOTÉ NEGATIVO EL AUMENTO AL PRECIO DE LOS COMBUSTIBLES Y VEHÍCULOS ELÉCTRICOS O HÍBRIDOS!!",
       "fecha": "2026-12-18T02:16:07+00:00"
@@ -518,11 +523,6 @@
       "id": "2S3JrX-eSh8",
       "titulo": "🔴ÚLTIMA HORA!! BUENAS NOTICIAS PARA MILLONES DE COLOMBIANOS QUE SERÍAN AFECTADOS EN LA TRIBUTARIA!!",
       "fecha": "2026-12-10T01:38:39+00:00"
-    },
-    {
-      "id": "Zh_RzBdfdqI",
-      "titulo": "🔴EL PUEBLO NO AGUANTA MÁS lMPUEST0S!! VAMOS A DAR LA PELEA PARA QUE ESTO CAMBIE!!",
-      "fecha": "2026-12-06T22:04:34+00:00"
     }
   ]
 }
