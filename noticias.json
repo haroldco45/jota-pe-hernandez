@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T07:59:19.258Z",
+  "actualizado": "2027-01-02T15:10:08.392Z",
   "canal": "UCn5ZEYfPJF_D84XFS0u434w",
   "noticias": [
     {
@@ -39,6 +39,12 @@
       "fecha": "2026-12-21T13:32:31.000Z"
     },
     {
+      "titulo": "Levy Rincón no bajó de “arrodilladop” a Jota Pe Hernández por apoyar la reforma tributaria de De la Espriella",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcnZ6ME5OTUpEQXZ0RHV6UkpMNy03bWJsb20xdXowaExsOW9XUW9RdVJpNEVHZHRScnFXMHlwY0dmMlMtOWE3VmdWeEg2WlVPWFBZdnNHbkhYcEpMb2lFMy1idmZIQVBBMzFqQXhjYklqdWd2S3l5N0RMVWxvU0tURW43elc1NVJsbDRNRU8yQXh2Umo5TzhjNnJJX1ZERlhHS3hWdXFoZG1qTjBWME9KSTBRWjJ4VHJTakREVWkwUlJZbS1YRjJXT3BwTkMzTWRkR1N4NElubVBhdWZsUFVuZVQ4VnNXV2ZYQlE?oc=5",
+      "fuente": "Publimetro Colombia",
+      "fecha": "2026-12-21T08:00:00.000Z"
+    },
+    {
       "titulo": "Jota Pe Hernández e Iván Cepeda protagonizaron nuevo encontrón durante el debate de la ley de Rescate Económico: “Por qué son tan cínicos”",
       "enlace": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdHM1ZTlWZzN2NzNDZE9GZzRZMk1Md3NScllVcGlsdC12WldzR0RnVHJ4NmxXcnk3SUNZWUMzTHp5RWFRalotT2lzXzNhdE84UXhRcVYwcmNsV0ZtQW5wWFNTQlNfaVlVRmg4X2RudWdpdDJ2WEdLbzg4U0xqTmlsTi1UUURMamhTRXd0c3haMGhNYmNwWDQ4eTFvMGhoUjRQdHVITE1qVHdfcUZYU29qcnhORTk2Rm5qOWJWTnY0VTdIU1prdWF3SkhYc3JncllPT1R3ZjhnZ0VBQ2NSbDZzMnd3X3lweXpkZS02eUxCVmlKT2Izbk5sNGdQRzZrVkF6S1ZMWGE3bDZVXzRP0gGnAkFVX3lxTFAyNDVnUnB4MHI5aWs4T2Y1eXNhMUZZR3FyalZUWWlrM0JCMmk4c3dyWEVmdVU1SlpZN0pyaHlUakhZWG53V1o0cHh3OENaTGlJQlNkMk1vR1RzbVBQbUk0eGVKRTExSXVxZDktQS1rbWZqM2h5bWF0a2dxY1Y3OGdnb1ByaWxSczdPZkEzd283N0V6Y1MxbHQ4cG9rUHpESHh6WWRueVAydTR5bGZLeVNqdWFLcE8xQzNoNjlsX0w3enpHYjdpVlkwMlRiTXlOV1U0cWI1bk1lTHdFdkpjRl9COFdEaVpkWS1UM1kyUk1KcUNUbWtpSUdYSEpBa2NWd3R2cDFKWDkzeDZVU2VRTjdZOWJCVkdOd2ZON0NLYVVvcTJtdTY0Tmc?oc=5",
       "fuente": "Infobae",
@@ -48,12 +54,6 @@
       "titulo": "Jota Pe Hernández encara a Iván Cepeda en el debate de la Ley de Rescate Fiscal: “Son tan cínicos... fueron tan bandidos”",
       "enlace": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSmluRmhnc3k1QldwV0IyRGF6eC1yRHFMWk5IZWM3ZkZCeWE1ZVNReUtkWjF1RWxQTW5FZGx0U2lHb1EzMTkwVFgyNUM4d3dTVUpkUk1uTFpMT0NuM2UzSmFnd2dhU3c0dGotdXg0OUN3RjZ0eGhHaTJkMFdfM1NIb0ZPb0ppeTVjczZLRXRfUVVzOG9NeVlzSWdlaHhMX2NhTDVFYXNGaWNlU2l6d0VJYldxa1F1RVVXbUwtRWJNNVFMOThVTk1lNnNKRXhHZGpGN0dyaExnVFBzbXdCREhDYUZURC1Md3NmQTcyeWlLSm4zYkt6aE9kNXJmY1pUR3PSAYQCQVVfeXFMTUNXTjJwQXVtNDFrbkRyaXQ5ZmNRbEhSdUpkQzhtZFF3dk5iRmVQVmRMWmlvV2otYkhwNi1wSFBNU2RNNjZsamp1T2E5d2ZQRHJLdTdHWTBSTTRtRlNiZ0xSN2ZSaW5vZzVoUjJkcVBweFlCWlY0MmpaMVFGNHVUcF9WdTNVYS1SbTlLQzJmLWNxcjZuY2c4UHZEcVRqWEhiM0l1SFdpaDNKOFJTQzZCMmQwU3NTRHFfdEctRnl6bmYxX3B3c0RjV3EtVXVlVVg4MHJkbllpYTVRam1JY1l1RU1RVHZMaDFZNGs5VGgzZlNMejcxSjM0Nm4wZ2Q1ZzhPOG9INHI?oc=5",
       "fuente": "Revista Semana",
-      "fecha": "2026-12-21T08:00:00.000Z"
-    },
-    {
-      "titulo": "Levy Rincón no bajó de “arrodilladop” a Jota Pe Hernández por apoyar la reforma tributaria de De la Espriella",
-      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcnZ6ME5OTUpEQXZ0RHV6UkpMNy03bWJsb20xdXowaExsOW9XUW9RdVJpNEVHZHRScnFXMHlwY0dmMlMtOWE3VmdWeEg2WlVPWFBZdnNHbkhYcEpMb2lFMy1idmZIQVBBMzFqQXhjYklqdWd2S3l5N0RMVWxvU0tURW43elc1NVJsbDRNRU8yQXh2Umo5TzhjNnJJX1ZERlhHS3hWdXFoZG1qTjBWME9KSTBRWjJ4VHJTakREVWkwUlJZbS1YRjJXT3BwTkMzTWRkR1N4NElubVBhdWZsUFVuZVQ4VnNXV2ZYQlE?oc=5",
-      "fuente": "Publimetro Colombia",
       "fecha": "2026-12-21T08:00:00.000Z"
     },
     {
@@ -73,6 +73,12 @@
       "enlace": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajFqN3pWbXZqcU5kS3Nwc3dYa0p4d0xndFZIZnIxdFlXdUczMW1sRkpDYllkaTlKMlFVVnFVd3NicDFySUhaSHZRM056eHdKZUN1TlBveXVhRklQLVIwTE8tRkxMelVKbVNTQ1MwTl9tTW5Vai1acWk0SmhOUjYzQXJmWGtUQVVlc1c3NEFGV04ycWRYUEhJYl9QVHRhWEZKTkh4Uk8tV3RicFh0SHBv?oc=5",
       "fuente": "El Pais Vallenato",
       "fecha": "2026-12-17T00:39:12.000Z"
+    },
+    {
+      "titulo": "El senador Alejandro Ocampo, del Pacto Histórico, sugirió eliminar el subsidio al Acpm para vehículos particulares de congresistas, una medida que incluiría a alcaldes, altos funcionarios y personas de mayores ingresos, y busca que quienes aprueben gravámenes asuman también el precio total del combustible en medio del proyecto de rescate económico",
+      "enlace": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMm01N25GZEFqU2M4c1lTWFdCZzFOVnNkd1gwbV8yaTFqUUZTdnpVRVJSclNKdDBNLVI0TFVWakxUZFZJZTNLN3FzYlFWbjV6bnF2QWtTaXM3MmQ0akFPTmhib19PbTlWRmlwQ3EwMkRfQmRYZGstWkxZNkJLQWZfY0dnM0UtQ21zaC1sOUdxcmpsc3FHSGxqcG5yQkNuVVlJYnZfa0ZCRzFtQ2JCUEY4bTVsQVZsUDgxZWVjVDh5NEI0OUN5cXJSV2dEdWRWWnlsQTRhOXRpMGE5MTJ5all0b1dyX3JlamVtQkE?oc=5",
+      "fuente": "Facebook",
+      "fecha": "2026-12-16T19:24:42.000Z"
     },
     {
       "titulo": "Cepeda encendió la trifulca en debate de Ley de ajuste fiscal: Jota Pe Hernández le respondió duro",
@@ -279,15 +285,15 @@
       "fecha": "2026-12-09T08:00:00.000Z"
     },
     {
-      "titulo": "Gustavo Petro señaló a Jota P Hernández de acosar a Deicy Jiménez desde 2023; el senador respondió",
-      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ3VtaW1laU14RlpwVU45WWVacjRsQ3hTMjVESVMxN0NHUHlRal9vdHYyTUhQeW1oVHpnUXdzdUxXVnNDeEN2THhoa2Q0VGZubVVPRWhmVjhQNEpLV3VKMUExM09vWlR5U29KV1BVV1VWT1I0dXNMMkZuZFhwV2pLN3dQcTNaMW5BcFRJLXdCYk0zZW1mcDI1SjBrZ2dOTnFGQnIweFB3bGF5SV82ZzNrYzJTeHRSenMyM3ZzQjlxS3oyUHo3aVNGT0U2M1R6bWFhMkM0MzQycWtlZ9IB3wFBVV95cUxNa0hGNWswNl9rd3diU3hQcVI3NDNwc1k3eEx6cDRBc2dUaUN4Q1YwWl9VQ3B3ZFkySzhHMjB1dWNvWU9SdGNwM3ZxV2dLczdRR0MybmV4SlpmdmJtei0zbTRBOHNRNEZTQlFVeXBrSjdRTWV0MjQyaDJzSTJwdGNhWl9rbTVrdnIwVVRsSVdUb1VUdmJsNEdGeWNvcjZjZ2lTMXF1bWI0UE5nNXU5VnpTWGlzYUFBQkUxVVlKLU1jUmg4bWRMUXlzTHpCSTV1S0ZOWm0wWHRMMlBHTmUzZzJZ?oc=5",
-      "fuente": "El País",
-      "fecha": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "titulo": "El cruce entre el congresista y el expresidente en la red social X surgió después de que Hernández difundiera cuestionamientos sobre presuntas irregularidades en la contratación de mujeres durante el anterior Gobierno",
       "enlace": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObzFvRkdKdGZ1RzZSS2NrLXhqQjgtMGtNbk5ESklXdnFTOVpsSkI1aldkNG9fa3NNcUo0OFlVRzREaUs0VnZPQUI5amZ6Q0VQRjlQREt0c0dGT3BIN0RxX2pRdlZKcW1TWDVnZXVsSnd6TVN1TTVLX3FnZWkxU08tT3B6YVJzNFg1ejN1WlF5WmVlOE16aC1uNDZybFlJZTZRUVMzV3QydFBKYi1LNjZHaDEyNG4ySDMzbGduQVNUT1B4LWg5ZWNyNnNZeHNPWk93b2FWcnVPN3c2bm5XcEYyTFpycWRuakY0dzBv?oc=5",
       "fuente": "Facebook",
+      "fecha": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "titulo": "Gustavo Petro señaló a Jota P Hernández de acosar a Deicy Jiménez desde 2023; el senador respondió",
+      "enlace": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZ3VtaW1laU14RlpwVU45WWVacjRsQ3hTMjVESVMxN0NHUHlRal9vdHYyTUhQeW1oVHpnUXdzdUxXVnNDeEN2THhoa2Q0VGZubVVPRWhmVjhQNEpLV3VKMUExM09vWlR5U29KV1BVV1VWT1I0dXNMMkZuZFhwV2pLN3dQcTNaMW5BcFRJLXdCYk0zZW1mcDI1SjBrZ2dOTnFGQnIweFB3bGF5SV82ZzNrYzJTeHRSenMyM3ZzQjlxS3oyUHo3aVNGT0U2M1R6bWFhMkM0MzQycWtlZ9IB3wFBVV95cUxNa0hGNWswNl9rd3diU3hQcVI3NDNwc1k3eEx6cDRBc2dUaUN4Q1YwWl9VQ3B3ZFkySzhHMjB1dWNvWU9SdGNwM3ZxV2dLczdRR0MybmV4SlpmdmJtei0zbTRBOHNRNEZTQlFVeXBrSjdRTWV0MjQyaDJzSTJwdGNhWl9rbTVrdnIwVVRsSVdUb1VUdmJsNEdGeWNvcjZjZ2lTMXF1bWI0UE5nNXU5VnpTWGlzYUFBQkUxVVlKLU1jUmg4bWRMUXlzTHpCSTV1S0ZOWm0wWHRMMlBHTmUzZzJZ?oc=5",
+      "fuente": "El País",
       "fecha": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -351,27 +357,21 @@
       "fecha": "2026-12-07T10:52:10.000Z"
     },
     {
-      "titulo": "Jota Pe Hernández presentó una querella por calumnia agravada contra Gustavo Petro",
-      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0cwRF9XbUFLbC02ZnNnTVRJcVZ4TU9lcmJXMkU0YjN4aTZORFVFTzdTck1YRV9TM2hMbFFUdGJWTVY2MTkwaC15UUVvT0FlLVktcFdLTUY4cENCdmhwcXBGaEEyTW5uQTFKQ0Q4cktmQ0szTXphalVKazl1OGNCazdjWUFseHpWaTZRaEthREM2dkl4YTRORGhDN0EzazhnY3I1NHFZZ3J4dTU5QUhiTXc5S2FTMGljVnM1MTZR0gHLAUFVX3lxTE9uV0I5bWxSdWVxb0FEZVdKbUZ2eUlMTV8zQW9qc3dzdXhGc0ZKbmRoWWlMU2w5MzFGd015NHBubUdCLV8zYmRfaWQ5YXpYQzV6Vk9ZTGVXTjBoaXZJS0oxWGlXd3pTTU1WSWNzVDFzb1ZnLWV6OFVfMFNaZE1fVU1yZXd0dG14RXBkVEtxR0VieDZKZlkzZy16S1pFNFhBNC1Hdm1ocFh0RmJyUDd3cHpIVzk5bm9KRkFNdmpIUUcyaGFOVmZhR1NTNmZZ?oc=5",
-      "fuente": "Blu Radio",
-      "fecha": "2026-12-07T08:00:00.000Z"
-    },
-    {
       "titulo": "Gustavo Petro afirmó que Jota Pe Hernández acosó a Deicy Jiménez y el senador le respondió: “Desesperadamente está calumniando a otros”",
       "enlace": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTnN0dWhiaHo5SjlWSUNwV1ByS28yai1GMmNYcXlJaTJUX05zdTRMaEVla1ZKOUJ2MzRnZnZaRTN5YktvZmxYNTZpMkhTMmp5U0MxbnplTVI3NFMtR0Uza08wSy10M2JHQ3I2ejVjNHpPV2Q2SWx6LTd2S3B5ODgtWTZ4em1GdVA0ZFAtdUVCcm16TG90clp0WXc2WGMzbW1IRktYSnl0UDlUSXNZVHV3MWU3M05hc25EX2RPOXN0dHhINE56a1lrOUg4ai0xR0RLUmZ0bUkwVnJBNmFDcXo2YXB6ZFpYTWl2M0NmeUtacU9CTGRjMTJYOS1SbFpuS0xzZkJVd1BjUzbSAaMCQVVfeXFMTktLMHM2MHNzeEVrOTNXWnhfVkRSRGFqVzZ0SGV6NGVmbU5DcTVnVVJsNXlwYnQtVzNDdFdYNkdhRVRZTHEtY2J5eGNYR0hvbUxhaWxvVTd0cjA2UVNNVHpOWUpaRkZRNWlVWi1teUFCbnhRV0dUcGhrN0lLRmhYQ2RPc3A3QkdtQUNaVVptOHFEN2p2SE1IaENqS3FfSUNVUTJRS3g1RkptY0pIanVUTnBCaFV0REFGZlJiQWxWZkZqaTNOdThOOHBfSE5wTEptRDVXM2Jrb0RmRTNhUXo2bUtqa3p6bkRPWVVqX21LWmVOSDk2cnBYTHh5OGJWazBfOWV1SVpGNGsyZXNjS1ZtT24yUkUyUjdZYlVtR1dtbWF0d3Vr?oc=5",
       "fuente": "Infobae",
       "fecha": "2026-12-07T08:00:00.000Z"
     },
     {
-      "titulo": "Jota Pe Hernández denunció a Petro ante la Fiscalía por calumnia en el caso de los sexocontratos: “Lo que afirmó es falso y lo sabe” | El Colombiano",
-      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2JGRmlKcEpiQW45QnptTFdkMDlKZThXT1FUV1V6NDN6OVFWQk1CRm00VS1IeWFIWWpXb21Ba08ySWVneThFMk1jSGRYeVdBUUEwdms2Q3J4S1pCQ1RsRk4yMDd3ZUZLMTZWR3NXYnM5NWF3OGJLeVdNT1I3XzBIQVQyN2JfNXJkRmZGbG9rWXFYQmR0enIyVTFkYjNGRDhzamszT0FibElRUm5zc0duaNIBtgFBVV95cUxOb1cyb2VfNTR0RTVZdGFxODdxTFFsYi1NdEQ4V2ZaQXk3VWU0dUFrS3J6MnlGQ2VTX20yWGtvSXl1UGtHUE9JcUZQRmZuUWx5MUttWFR3U2FMNHZJaGNfV0xPZWgzSUxrOGtRZl94MmswNHZBak1jVVpZUVBJUVF5MGNOVnRWaENLdktFTlZnSGFxdVFnWG1veWE1QUczNENjWWx6Tjhldjk2UXZ2ZU9RQTNxblphZw?oc=5",
-      "fuente": "El Colombiano",
+      "titulo": "Jota Pe Hernández presentó una querella por calumnia agravada contra Gustavo Petro",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM0cwRF9XbUFLbC02ZnNnTVRJcVZ4TU9lcmJXMkU0YjN4aTZORFVFTzdTck1YRV9TM2hMbFFUdGJWTVY2MTkwaC15UUVvT0FlLVktcFdLTUY4cENCdmhwcXBGaEEyTW5uQTFKQ0Q4cktmQ0szTXphalVKazl1OGNCazdjWUFseHpWaTZRaEthREM2dkl4YTRORGhDN0EzazhnY3I1NHFZZ3J4dTU5QUhiTXc5S2FTMGljVnM1MTZR0gHLAUFVX3lxTE9uV0I5bWxSdWVxb0FEZVdKbUZ2eUlMTV8zQW9qc3dzdXhGc0ZKbmRoWWlMU2w5MzFGd015NHBubUdCLV8zYmRfaWQ5YXpYQzV6Vk9ZTGVXTjBoaXZJS0oxWGlXd3pTTU1WSWNzVDFzb1ZnLWV6OFVfMFNaZE1fVU1yZXd0dG14RXBkVEtxR0VieDZKZlkzZy16S1pFNFhBNC1Hdm1ocFh0RmJyUDd3cHpIVzk5bm9KRkFNdmpIUUcyaGFOVmZhR1NTNmZZ?oc=5",
+      "fuente": "Blu Radio",
       "fecha": "2026-12-07T08:00:00.000Z"
     },
     {
-      "titulo": "Jota Pe Hernández denunció ante la Fiscalía al expresidente Petro por publicaciones en X",
-      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWNZak54ek5va0ptYXQxUjZUejF0RWN6UWU1OVBaOVpsT01vSllFbjNjQ1BzX1lsZXdSdFdWd2xNOUcxV0VWUXZqd3hFVXJoRVo0N2NwQlNQUDg2QVR0aXhESHVHUHhPUHRYX1lBeEVKT0piSG15NHhOUGROUC1sM254MUJrV3pnbElkVFlqMVNYcFJpLVVNSWJ0STJjSkJnVnJaVEdjTzRORnRNQ3loTlVHaDY0NUtnZnB2NHlXekhWTjVaazd6eHBqS2taMVFN?oc=5",
-      "fuente": "Revista Semana",
+      "titulo": "Jota Pe Hernández denunció a Petro ante la Fiscalía por calumnia en el caso de los sexocontratos: “Lo que afirmó es falso y lo sabe” | El Colombiano",
+      "enlace": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOc2JGRmlKcEpiQW45QnptTFdkMDlKZThXT1FUV1V6NDN6OVFWQk1CRm00VS1IeWFIWWpXb21Ba08ySWVneThFMk1jSGRYeVdBUUEwdms2Q3J4S1pCQ1RsRk4yMDd3ZUZLMTZWR3NXYnM5NWF3OGJLeVdNT1I3XzBIQVQyN2JfNXJkRmZGbG9rWXFYQmR0enIyVTFkYjNGRDhzamszT0FibElRUm5zc0duaNIBtgFBVV95cUxOb1cyb2VfNTR0RTVZdGFxODdxTFFsYi1NdEQ4V2ZaQXk3VWU0dUFrS3J6MnlGQ2VTX20yWGtvSXl1UGtHUE9JcUZQRmZuUWx5MUttWFR3U2FMNHZJaGNfV0xPZWgzSUxrOGtRZl94MmswNHZBak1jVVpZUVBJUVF5MGNOVnRWaENLdktFTlZnSGFxdVFnWG1veWE1QUczNENjWWx6Tjhldjk2UXZ2ZU9RQTNxblphZw?oc=5",
+      "fuente": "El Colombiano",
       "fecha": "2026-12-07T08:00:00.000Z"
     },
     {
@@ -384,6 +384,12 @@
       "titulo": "Jota Pe Hernández denunció a Petro ante la Fiscalía por calumnia: dijo que acosaba a Deicy Jiménez",
       "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUHl4NzJfek0zZkE0ZVBHYUNsX1pfbDdSVW4yX3FsWEtKV2U1LW1zaEZjMXlZVVFIdmlRVkZtY0E1aXNSVFpzNE1aZnB1M01kNU9YbnM5LVBVRGZsbURJOWU1UEVoZVRwaWZlLWNzZWRpX1RyNGU2VUp5eEpFcHNxTTlsOUI4b3QzWFVxbjVyNTFlejlVSURpWHJLaw?oc=5",
       "fuente": "Minuto60",
+      "fecha": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "titulo": "Jota Pe Hernández denunció ante la Fiscalía al expresidente Petro por publicaciones en X",
+      "enlace": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVWNZak54ek5va0ptYXQxUjZUejF0RWN6UWU1OVBaOVpsT01vSllFbjNjQ1BzX1lsZXdSdFdWd2xNOUcxV0VWUXZqd3hFVXJoRVo0N2NwQlNQUDg2QVR0aXhESHVHUHhPUHRYX1lBeEVKT0piSG15NHhOUGROUC1sM254MUJrV3pnbElkVFlqMVNYcFJpLVVNSWJ0STJjSkJnVnJaVEdjTzRORnRNQ3loTlVHaDY0NUtnZnB2NHlXekhWTjVaazd6eHBqS2taMVFN?oc=5",
+      "fuente": "Revista Semana",
       "fecha": "2026-12-07T08:00:00.000Z"
     },
     {
@@ -475,12 +481,6 @@
       "enlace": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY3dVWGVtMnlTMDdfRHZHOXJBd2x1X3ktWEZWcTFpejJxZDNxcTByU2hfa09QR2UtTFBXclptWHlOZlhrbmF6Z2FGSmdhS3E5eEFBZXh2TE9NdS05Vjc1STZjVC1xY3g0VzFwc1FMVkloOFpjajRCd0FmMEhFQ1hHSHV0T3FQOC1CQkRSUWdyYWpzbEhDWFdqTXFlc2pBRE5tdm5hb9IBqgFBVV95cUxOMHVjT1hQd1dyS3dBNTRPU1h6MXJiLUphQ2tqOS1HRzZONjUtVlJzRmVjWnRoNEh1NGxyVEtmTUxVcHBXNHIxZXFBd2xyXzU4ZDhGNHp0d2RpNm9qTkVDc1NOeWhWYlY2NWk4SU9wOXgzRDByQjVEZ29iOTZ0b2x5Ujh5M0t4STJUdHRLSE5ndHpKeUxTenhNX1NEd0RQVUFoQURJc2pJaW53QQ?oc=5",
       "fuente": "Pulzo",
       "fecha": "2026-12-04T08:00:00.000Z"
-    },
-    {
-      "titulo": "Salen a la luz antecedentes del padre de Lilo Chafardet, \"invitada especial\" en viajes de Petro",
-      "enlace": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZFBYalZhdUtxS2YxVEJ3Z0JrdU1Cd1RYN0tWV2VKRWhBWDl1cUZyc09tVTg5amtMaFowSUtuNTFUcFdfVUR3NEFuY3FGMzc0VTFIUXpmdjVCR2xiVm1WVGZNSnhZNGRZLWFnVzNENXBuWEs2Z09YTDhHWGRGVW1DM1JraXpzRExUUUlDN2ZMNnNSbTRTZEdjaWo1dkNfVHRrdTVjY0xyZlpuSkE0SU5ZVjI2OGvSAbQBQVVfeXFMTWRQWGpWYXVLcUtmMVRCd2dCa3VNQndUWDdLVldlSkVoQVg5dXFGcnNPbVU4OWprTGhaMElLbjUxVHBXX1VEdzRBbmNxRjM3NFUxSFF6ZnY1QkdsYlZtVlRmTUp4WTRkWS1hZ1czRDVwblhLNmdPWEw4R1hkRlVtQzNSa2l6c0RMVFFJQzdmTDZzUm00U2RHY2lqNXZDX1R0a3U1Y2NMcmZabkpBNElOWVYyNjhr?oc=5",
-      "fuente": "Pulzo",
-      "fecha": "2026-12-04T03:25:50.000Z"
     }
   ],
   "videos": [
